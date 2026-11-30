@@ -1,0 +1,26 @@
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+        \contourlength{0.55pt}
+        \draw[teal!75!black,very thick,domain=0.25:6.8,samples=150,smooth,variable=\x]
+            plot ({\x},{0.55+0.38*sin(250*\x)});
+        \draw[teal!75!black,very thick,domain=9.3:15.6,samples=150,smooth,variable=\x]
+            plot ({\x},{0.55+0.38*sin(250*\x)});
+        \node[teal!75!black,above=7pt] at (3.5,0.85) {\contour{white}{onda de materia asociada}};
+
+        \draw[<->,gray!75!black] (0.97,-0.08) -- (2.41,-0.08)
+            node[midway,below=2pt,text=black] {\contour{white}{$\lambda_{\mathrm{dB}}$}};
+        \draw[densely dashed,gray!65] (0.97,0.18) -- (0.97,-0.2);
+        \draw[densely dashed,gray!65] (2.41,0.18) -- (2.41,-0.2);
+
+        \filldraw[fill=orange!20,draw=orange!70!black,very thick] (8.05,0.55) circle (1.02);
+        \draw[red!70!black,thick] (7.35,0.05) .. controls (7.75,0.35) and (8.3,0.8) .. (8.7,1.05);
+        \draw[red!70!black,thick] (7.35,1.05) .. controls (7.75,0.75) and (8.3,0.3) .. (8.7,0.05);
+        \draw[->,very thick,orange!80!black] (9.2,0.55) -- (11.05,0.55)
+            node[midway,above=3pt,text=black] {\contour{white}{velocidad $v$}};
+        \node[below=1pt,align=center] at (8.05,-0.65) {\contour{white}{pelota de béisbol}\\\contour{white}{$m\approx0.145\,\mathrm{kg}$}};
+        \node[align=center] at (13.1,-0.7) {\contour{white}{escala microscópica:} \\\contour{white}{$\lambda_{\mathrm{dB}}\approx4.6\times10^{-34}\,\mathrm{m}$}};
+    \end{tikzpicture}
+    \caption{Representación esquemática (no a escala) de la dualidad onda--partícula para una pelota en movimiento. La longitud de onda de de Broglie es $\lambda_{\mathrm{dB}}=h/p=h/(mv)$; para los datos del problema resulta mucho menor que cualquier escala macroscópica.}
+    \label{fig:de-broglie-taller4}
+\end{figure}

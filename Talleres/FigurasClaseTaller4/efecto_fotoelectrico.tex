@@ -1,0 +1,34 @@
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+        \contourlength{0.55pt}
+        \filldraw[fill=yellow!35,draw=orange!80!black,thick] (1,0) circle (0.48);
+        \draw[orange!75!black,thick] (0.76,-0.33) .. controls (0.98,-0.12) and (1.02,0.12) .. (1.24,0.33);
+        \node[below=5pt] at (1,-0.48) {\contour{white}{lámpara, $P$}};
+
+        \draw[orange!60,dashed] (1.48,0) -- (10.35,1.85);
+        \draw[orange!60,dashed] (1.48,0) -- (10.35,-1.85);
+        \draw[->,orange!65!black,thick] (1.5,0.14) -- (4.3,0.72);
+        \draw[->,orange!65!black,thick] (1.5,-0.14) -- (4.3,-0.72);
+        \draw[decorate,decoration={snake,amplitude=1.1mm,segment length=5mm},->,blue!75!black,very thick]
+            (1.7,0) -- (10.15,0);
+        \node[blue!75!black,above=6pt] at (6.0,0.12) {\contour{white}{fotón incidente, $E_\gamma=h\nu$}};
+
+        \filldraw[fill=blue!15,draw=blue!65!black,thick] (10.35,-1.9) rectangle (10.75,1.9);
+        \foreach \y in {-1.5,-1.0,-0.5,0,0.5,1.0,1.5}
+            \foreach \x in {10.45,10.65}
+                \fill[blue!75!black] (\x,\y) circle (1.5pt);
+        \node[above=5pt,align=center] at (10.55,1.9) {\contour{white}{placa de}\\\contour{white}{potasio}};
+
+        \draw[->,red!75!black,very thick] (10.85,0.65) -- (12.6,1.35);
+        \draw[->,red!75!black,very thick] (10.85,0.05) -- (12.9,0.2);
+        \draw[->,red!75!black,very thick] (10.85,-0.55) -- (12.55,-1.35);
+        \node[red!75!black,align=center] at (13.7,0.55) {\contour{white}{fotoelectrones}\\\contour{white}{emitidos}};
+        \node[above,align=center] at (13.05,1.75) {\contour{white}{$h\nu\geq\Phi$}};
+
+        \draw[<->,gray!70!black,thick] (1.5,-2.45) -- (10.3,-2.45)
+            node[midway,below=3pt,text=black] {\contour{white}{distancia fuente--placa: $r=1\,\mathrm{m}$}};
+    \end{tikzpicture}
+    \caption{Esquema del efecto fotoeléctrico. Para emisión isotrópica, el flujo en la placa es $F=P/(4\pi r^2)$ y el flujo de fotones monocromáticos es $\dot N/A=F/(h\nu)$. Un electrón puede salir si $h\nu\geq\Phi$; su energía cinética máxima es $K_{\max}=h\nu-\Phi$, mientras que la frecuencia umbral satisface $\Phi=h\nu_0$.}
+    \label{fig:fotoelectrico-taller4}
+\end{figure}

@@ -1,0 +1,197 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{contour}
+\usetikzlibrary{decorations.pathmorphing}
+\usepackage{float}
+\usepackage[backend=biber,style=authoryear]{biblatex}
+\addbibresource{bibliography.bib}
+\contourlength{1.2pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip}
+
+\title{Astrofísica Moderna\\[0.4em]
+\large Fenomenología de la Mecánica Cuántica\\
+\normalsize Preguntas Think--Pair--Share}
+\author{Daniel Soto Villada}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Fenomenología de la Mecánica Cuántica}
+\begin{enumerate}
+    \item \textbf{Efecto fotoeléctrico.} Para un experimento de efecto fotoeléctrico, se ilumina una placa de potasio con una lámpara de potencia $P=1\,\mathrm{W}$. A una distancia $r=1\,\mathrm{m}$, el flujo del frente de onda es:
+    \begin{itemize}
+        \item (A) $P/(4\pi r)\approx0.080\,\mathrm{W\,m^{-1}}$.
+        \item (B) $P/(2\pi r^2)\approx0.160\,\mathrm{W\,m^{-2}}$.
+        \item (C) $P/r^2\approx1.0\,\mathrm{W\,m^{-2}}$.
+        \item \textcolor{red}{(D) $P/(4\pi r^2)\approx0.080\,\mathrm{W\,m^{-2}}$.}
+    \end{itemize}
+    \textit{Solución.} Suponiendo que la lámpara emite isotrópicamente, su potencia se distribuye sobre una esfera de área $4\pi r^2$. Por tanto,
+    \[
+        F=\frac{P}{4\pi r^2}
+        =\frac{1\,\mathrm{W}}{4\pi(1\,\mathrm{m})^2}
+        =7.96\times10^{-2}\,\mathrm{W\,m^{-2}}.
+    \]
+    La respuesta es \textbf{(D)} (véase la Fig. \ref{fig:fotoelectrico-taller4}). \parencite[Sec. 16.1]{chaparro2026}
+    \input{FigurasClaseTaller4/efecto_fotoelectrico.tex}
+
+    \item \textbf{Tiempo clásico para acumular $W=2.1\,\mathrm{eV}$.} Un electrón en la placa de potasio recoge energía de un área circular de radio atómico $a=1\times10^{-10}\,\mathrm{m}$. Si la función trabajo del potasio es $2.1\,\mathrm{eV}$, el tiempo para acumular esa energía si llega de forma continua es aproximadamente:
+    \begin{itemize}
+        \item (A) $\sim1.4\,\mathrm{s}$.
+        \item (B) $\sim14\,\mathrm{s}$.
+        \item \textcolor{red}{(C) $\sim1.4\times10^2\,\mathrm{s}$.}
+        \item (D) $\sim1.4\times10^3\,\mathrm{s}$.
+    \end{itemize}
+    \textit{Solución.} Usamos el flujo del problema anterior. La potencia que incide sobre el área efectiva $A=\pi a^2$ es
+    \[
+        P_e=FA=(7.96\times10^{-2})\pi(1.0\times10^{-10})^2
+        =2.50\times10^{-21}\,\mathrm{W}.
+    \]
+    La energía necesaria es $W=(2.1\,\mathrm{eV})(1.602\times10^{-19}\,\mathrm{J/eV})=3.36\times10^{-19}\,\mathrm{J}$. Así,
+    \[
+        t=\frac{W}{P_e}=1.34\times10^2\,\mathrm{s}\approx1.4\times10^2\,\mathrm{s}.
+    \]
+    La respuesta es \textbf{(C)}. \parencite[Sec. 16.1]{chaparro2026}
+
+    \item \textbf{Flujo de fotones.} ¿Cuál es el número de fotones por unidad de área que inciden en la placa metálica del problema anterior? Suponga que la luz es monocromática, con longitud de onda $5890\,\text{\AA}$ (luz amarilla).
+    \begin{itemize}
+        \item (A) $1.4\times10^{11}\,\mathrm{fot\,m^{-2}\,s^{-1}}$.
+        \item (B) $3.4\times10^{14}\,\mathrm{fot\,m^{-2}\,s^{-1}}$.
+        \item \textcolor{red}{(C) $2.4\times10^{17}\,\mathrm{fot\,m^{-2}\,s^{-1}}$.}
+        \item (D) $8.0\times10^{-2}\,\mathrm{fot\,m^{-2}\,s^{-1}}$.
+    \end{itemize}
+    \textit{Solución.} La energía de cada fotón es
+    \[
+        E_\gamma=\frac{hc}{\lambda}
+        =\frac{(6.626\times10^{-34}\,\mathrm{J\,s})(2.998\times10^8\,\mathrm{m\,s^{-1}})}{5.890\times10^{-7}\,\mathrm{m}}
+        =3.37\times10^{-19}\,\mathrm{J}.
+    \]
+    El flujo de fotones es el flujo de energía dividido entre la energía por fotón:
+    \[
+        \frac{\dot N}{A}=\frac{F}{E_\gamma}
+        =\frac{7.96\times10^{-2}}{3.37\times10^{-19}}
+        =2.36\times10^{17}\,\mathrm{fot\,m^{-2}\,s^{-1}}.
+    \]
+    La respuesta es \textbf{(C)}. \parencite[Sec. 16.1]{chaparro2026}
+
+    \item \textbf{Función trabajo del sodio.} Si la frecuencia de corte del efecto fotoeléctrico para el sodio es $\nu_0\approx5.6\times10^{14}\,\mathrm{Hz}$, la función trabajo $\Phi=h\nu_0$ vale:
+    \begin{itemize}
+        \item (A) $\approx1.4\,\mathrm{eV}$.
+        \item \textcolor{red}{(B) $\approx2.3\,\mathrm{eV}$.}
+        \item (C) $\approx4.1\,\mathrm{eV}$.
+        \item (D) $\approx5.6\,\mathrm{eV}$.
+    \end{itemize}
+    \textit{Solución.} En la frecuencia umbral, la energía del fotón iguala la función trabajo:
+    \[
+        \Phi=h\nu_0=(6.626\times10^{-34})(5.6\times10^{14})
+        =3.71\times10^{-19}\,\mathrm{J}.
+    \]
+    Al convertir a electronvoltios, $\Phi=(3.71\times10^{-19})/(1.602\times10^{-19})=2.32\,\mathrm{eV}$. La respuesta es \textbf{(B)}. \parencite[Sec. 16.1]{chaparro2026}
+
+    \item \textbf{Orden de magnitud de $\lambda$ de Broglie.} Para una bola de béisbol de masa $m\approx0.145\,\mathrm{kg}$ y velocidad $v=10\,\mathrm{m\,s^{-1}}$, $\lambda=h/(mv)$ es del orden de:
+    \begin{itemize}
+        \item (A) $10^{-10}\,\mathrm{m}$.
+        \item (B) $10^{-20}\,\mathrm{m}$.
+        \item (C) $10^{-30}\,\mathrm{m}$.
+        \item \textcolor{red}{(D) $10^{-34}\,\mathrm{m}$.}
+    \end{itemize}
+    \textit{Solución.} La relación de de Broglie da
+    \[
+        \lambda=\frac{h}{mv}
+        =\frac{6.626\times10^{-34}\,\mathrm{J\,s}}{(0.145\,\mathrm{kg})(10\,\mathrm{m\,s^{-1}})}
+        =4.57\times10^{-34}\,\mathrm{m}.
+    \]
+    El orden de magnitud es $10^{-34}\,\mathrm{m}$; la respuesta es \textbf{(D)} (véase la Fig. \ref{fig:de-broglie-taller4}). \parencite[Sec. 16.3]{chaparro2026}
+    \input{FigurasClaseTaller4/de_broglie.tex}
+
+    \item \textbf{Corrimiento Compton a $90^\circ$.} Un haz de rayos X con $\lambda_X=1.00\,\text{\AA}$ y otro de rayos $\gamma$ con $\lambda_\gamma=1.88\times10^{-2}\,\text{\AA}$ se dispersan por electrones libres a $\theta=90^\circ$. La fórmula de Compton para el electrón predice
+    \[
+        \Delta\lambda=\lambda_C(1-\cos\theta),\qquad \lambda_C=\frac{h}{m_ec}.
+    \]
+    ¿Cuál es el corrimiento $\Delta\lambda$ en cada caso?
+    \begin{itemize}
+        \item \textcolor{red}{(A) $\Delta\lambda_X=\Delta\lambda_\gamma=0.024\,\text{\AA}$.}
+        \item (B) $\Delta\lambda_X=\Delta\lambda_\gamma=0.00024\,\text{\AA}$.
+        \item (C) Depende de $\lambda_i$: $\Delta\lambda_\gamma>\Delta\lambda_X$.
+        \item (D) Depende de $\lambda_i$: $\Delta\lambda_\gamma<\Delta\lambda_X$.
+    \end{itemize}
+    \textit{Solución.} Para $\theta=90^\circ$, $1-\cos\theta=1$, de modo que $\Delta\lambda=\lambda_C$. Usando $\lambda_C=h/(m_ec)=2.426\times10^{-12}\,\mathrm{m}=0.02426\,\text{\AA}$, el corrimiento es el mismo para ambas longitudes de onda incidentes. La respuesta es \textbf{(A)} (véase la Fig. \ref{fig:compton-taller4}). \parencite[Sec. 16.2]{chaparro2026}
+    \input{FigurasClaseTaller4/dispersion_compton.tex}
+
+    \item \textbf{Energía cedida por el fotón de rayos X.} Para el fotón de rayos X del problema anterior, ¿cuánta energía cinética adquiere el electrón? (En eV.)
+    \begin{itemize}
+        \item (A) $\sim29\,\mathrm{eV}$.
+        \item \textcolor{red}{(B) $\sim294\,\mathrm{eV}$.}
+        \item (C) $\sim2.9\,\mathrm{keV}$.
+        \item (D) $\sim12.4\,\mathrm{keV}$.
+    \end{itemize}
+    \textit{Solución.} El fotón incidente tiene $\lambda_X=1.00\,\text{\AA}$ y, por el corrimiento Compton a $90^\circ$, el fotón dispersado tiene $\lambda'_X=1.00+0.02426=1.02426\,\text{\AA}$. La energía transferida al electrón es la diferencia entre las energías del fotón incidente y del dispersado:
+    \[
+        K_e=hc\left(\frac{1}{\lambda_X}-\frac{1}{\lambda'_X}\right)
+        =(12.398\,\mathrm{keV\,\text{\AA}})\left(1-\frac{1}{1.02426}\right)
+        =0.294\,\mathrm{keV}=294\,\mathrm{eV}.
+    \]
+    La respuesta es \textbf{(B)}. \parencite[Sec. 16.2]{chaparro2026}
+
+    \item \textbf{Porcentaje de energía perdida: rayos X.} Para el fotón de rayos X anterior, la fracción de energía perdida es aproximadamente:
+    \begin{itemize}
+        \item \textcolor{red}{(A) $\sim2.4\%$.}
+        \item (B) $\sim12\%$.
+        \item (C) $\sim36\%$.
+        \item (D) $\sim56\%$.
+    \end{itemize}
+    \textit{Solución.} La fracción de energía transferida desde el fotón es
+    \[
+        \frac{E_i-E_f}{E_i}
+        =1-\frac{hc/\lambda'_X}{hc/\lambda_X}
+        =1-\frac{\lambda_X}{\lambda'_X}
+        =\frac{\Delta\lambda}{\lambda_X+\Delta\lambda}.
+    \]
+    Con $\Delta\lambda=0.02426\,\text{\AA}$ y $\lambda_X=1.00\,\text{\AA}$, resulta $0.02426/1.02426=0.0237$, es decir, $2.37\%\approx2.4\%$. La respuesta es \textbf{(A)}. \parencite[Sec. 16.2]{chaparro2026}
+
+    \pagebreak
+    \item \textbf{Energía cedida por el fotón gamma.} Para el fotón gamma del problema 6, con $\lambda_i=1.88\times10^{-2}\,\text{\AA}$ y dispersión a $\theta=90^\circ$, ¿cuánta energía cinética adquiere el electrón? (En eV.)
+    \begin{itemize}
+        \item (A) $\sim38\,\mathrm{eV}$.
+        \item (B) $\sim378\,\mathrm{eV}$.
+        \item (C) $\sim37.8\,\mathrm{keV}$.
+        \item \textcolor{red}{(D) $\sim378\,\mathrm{keV}$.}
+    \end{itemize}
+    \textit{Solución.} Para $\lambda_\gamma=1.88\times10^{-2}\,\text{\AA}$ y $\theta=90^\circ$, la longitud de onda dispersada es
+    \[
+        \lambda'_\gamma=\lambda_\gamma+\lambda_C
+        =0.0188+0.02426=0.04306\,\text{\AA}.
+    \]
+    Entonces,
+    \[
+        K_e=hc\left(\frac{1}{\lambda_\gamma}-\frac{1}{\lambda'_\gamma}\right)
+        =(12.398\,\mathrm{keV\,\text{\AA}})\left(\frac{1}{0.0188}-\frac{1}{0.04306}\right)
+        \approx372\,\mathrm{keV}.
+    \]
+    El valor calculado es aproximadamente $3.7\times10^5\,\mathrm{eV}$, consistente con la opción \textbf{(D)}, $\sim378\,\mathrm{keV}$, dentro del redondeo de los datos. \parencite[Sec. 16.2]{chaparro2026}
+
+    \item \textbf{Porcentaje de energía perdida: rayos $\gamma$.} Para $\lambda_i\approx1.88\times10^{-2}\,\text{\AA}$ y $\theta=90^\circ$, la fracción de energía perdida por el fotón es aproximadamente:
+    \begin{itemize}
+        \item (A) $\sim2.4\%$.
+        \item (B) $\sim12\%$.
+        \item (C) $\sim36\%$.
+        \item \textcolor{red}{(D) $\sim56\%$.}
+    \end{itemize}
+    \textit{Solución.} La fracción perdida se calcula con la misma expresión del problema anterior:
+    \[
+        \frac{E_i-E_f}{E_i}
+        =\frac{\Delta\lambda}{\lambda_i+\Delta\lambda}
+        =\frac{0.02426}{0.0188+0.02426}
+        =0.563\approx56\%.
+    \]
+    La respuesta es \textbf{(D)}. \parencite[Sec. 16.2]{chaparro2026}
+\end{enumerate}
+
+\printbibliography[title={Referencias}]
+
+\end{document}
