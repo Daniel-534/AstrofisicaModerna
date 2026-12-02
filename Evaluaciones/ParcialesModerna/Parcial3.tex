@@ -72,7 +72,25 @@ En el modelo de Bohr del átomo de hidrógeno, $a_1$ y $a_2$ son los radios de l
 \]
 La opción correcta es \textbf{a)}. \parencite[Sec. 15.5, ec. (15.7), pp. 501--502]{chaparro2026}
 
-\pregunta{3}{Límite del modelo de Bohr}
+\pregunta{3}{Razón entre radios de Bohr para $n=4$}
+
+En el modelo de Bohr del átomo de hidrógeno, $r_1$ y $r_4$ son los radios de las órbitas con $n=1$ y $n=4$, respectivamente. ¿Cuál es el valor de $r_4/r_1$?
+
+\begin{enumerate}
+    \item $\dfrac{1}{2}$.
+    \item $1$.
+    \item $4$.
+    \item $8$.
+    \item \textcolor{red}{$16$.}
+\end{enumerate}
+
+\textbf{Desarrollo.} Los radios permitidos en el modelo de Bohr cumplen $r_n=a_0n^2$. Entonces,
+\[
+\frac{r_4}{r_1}=\frac{a_0(4)^2}{a_0(1)^2}=16.
+\]
+La opción correcta es \textbf{e)}. \parencite[Sec. 15.5, ec. (15.7), pp. 501--502]{chaparro2026}
+
+\pregunta{4}{Límite del modelo de Bohr}
 
 El modelo de Bohr es inconsistente con la imagen moderna de la mecánica cuántica porque no puede predecir cuál de las siguientes situaciones:
 
@@ -86,7 +104,24 @@ El modelo de Bohr es inconsistente con la imagen moderna de la mecánica cuánti
 
 \textbf{Desarrollo.} El modelo de Bohr y la teoría cuántica vieja describen órbitas y niveles discretos, pero no incorporan el comportamiento ondulatorio de la materia. La descripción ondulatoria asociada a de Broglie forma parte de la teoría cuántica moderna; por ello, la opción correcta es \textbf{a)}. \parencite[Sec. 15.10, pp. 518--520; Sec. 16.3.1, pp. 540--541]{chaparro2026}
 
-\pregunta{4}{Energía cinética en el efecto fotoeléctrico}
+\begin{samepage}
+
+\pregunta{5}{Serie de Lyman y absorción de radiación ultravioleta}
+
+La serie de Lyman del hidrógeno no suele observarse desde tierra en los espectros estelares porque:
+
+\begin{enumerate}
+    \item Las estrellas no emiten radiación ultravioleta.
+    \item El hidrógeno no existe en las estrellas.
+    \item \textcolor{red}{La atmósfera terrestre absorbe gran parte de la radiación ultravioleta.}
+    \item El efecto Doppler desplaza la serie al infrarrojo.
+    \item Los detectores CCD no son sensibles a esa radiación.
+\end{enumerate}
+
+\textbf{Desarrollo.} Las transiciones de la serie de Lyman terminan en el nivel fundamental ($n=1$) y se encuentran en el ultravioleta (Sec. 15.6). El libro indica que la atmósfera absorbe casi toda la radiación ultravioleta, principalmente por el ozono estratosférico (Sec. 7.2.1). Por eso, estas líneas no suelen observarse desde la superficie terrestre y la opción correcta es \textbf{c)}. \parencite[Sec. 7.2.1, pp. 230--231; Sec. 15.6, p. 503]{chaparro2026}
+\end{samepage}
+
+\pregunta{6}{Energía cinética en el efecto fotoeléctrico}
 
 Luz de longitud de onda $500\ \mathrm{nm}$ incide sobre sodio, cuya función de trabajo es $2.28\ \mathrm{eV}$. ¿Cuál es la energía cinética máxima de los electrones expulsados?
 
@@ -116,7 +151,7 @@ K_{\max}=\frac{1240\ \mathrm{eV\,nm}}{500\ \mathrm{nm}}-2.28\ \mathrm{eV}
 \]
 La opción correcta es \textbf{a)}. \parencite[Sec. 16.1, pp. 521--523]{chaparro2026}
 
-\pregunta{5}{Evidencia cuántica del efecto fotoeléctrico}
+\pregunta{7}{Evidencia cuántica del efecto fotoeléctrico}
 
 ¿El efecto fotoeléctrico proporciona evidencia experimental directa de cuál de las siguientes propiedades de la luz?
 
@@ -137,7 +172,37 @@ La opción correcta es \textbf{a)}. \parencite[Sec. 16.1, pp. 521--523]{chaparro
 
 \textbf{Desarrollo.} La explicación del efecto fotoeléctrico requiere que la energía de cada fotón sea $E_\gamma=h\nu$. Así se explica que la energía cinética máxima de los electrones dependa de la frecuencia de la luz y no de su intensidad. Por ello, el efecto da evidencia directa del enunciado II, pero no prueba por sí mismo I ni III. La opción correcta es \textbf{a)}. \parencite[Sec. 16.1, pp. 521--523; Sec. 16.3.1, pp. 540--541]{chaparro2026}
 
-\pregunta{6}{Nodos en el centro de un pozo infinito}
+\pregunta{8}{Probabilidad en un intervalo unidimensional}
+
+Una partícula tiene la función de onda normalizada
+\[
+\psi(x)=
+\begin{cases}
+0, & x\leq a,\\[4pt]
+\sqrt{a}/x, & x>a.
+\end{cases}
+\]
+¿Cuál es la probabilidad de encontrarla entre $x=a$ y $x=2a$?
+
+\begin{enumerate}
+    \item \textcolor{red}{$\dfrac{1}{2}$.}
+    \item $\dfrac{1}{3}$.
+    \item $\sqrt{\dfrac{1}{2}}$.
+    \item $\sqrt{\dfrac{1}{3}}$.
+    \item $1$.
+\end{enumerate}
+
+\textbf{Desarrollo.} La regla de Born establece que la probabilidad de hallar la partícula en el intervalo se calcula integrando $|\psi(x)|^2$ en él. Para $x>a$, se tiene $|\psi(x)|^2=a/x^2$, por tanto,
+\[
+P(a\leq x\leq2a)
+=\int_a^{2a}|\psi(x)|^2\,dx
+=\int_a^{2a}\frac{a}{x^2}\,dx
+=a\left[-\frac{1}{x}\right]_a^{2a}
+=\frac{1}{2}.
+\]
+La función sí está normalizada, pues $\int_a^{\infty}|\psi(x)|^2\,dx=\int_a^{\infty}a/x^2\,dx=1$. La opción correcta es \textbf{a)}. \parencite[Sec. 18.3.4, ecs. (18.31)--(18.32), p. 601]{chaparro2026}
+
+\pregunta{9}{Nodos en el centro de un pozo infinito}
 
 Para una partícula en un pozo de potencial unidimensional e infinitamente profundo, ¿para qué estados se anula la densidad de probabilidad en el centro del pozo?
 
@@ -161,7 +226,24 @@ Para una partícula en un pozo de potencial unidimensional e infinitamente profu
 \]
 En el centro, $x=L/2$, la función de onda es proporcional a $\sin(n\pi/2)$, que vale cero para $n$ par. Como la densidad de probabilidad es $|\psi_n|^2$, también se anula allí para esos estados. La opción correcta es \textbf{a)}. \parencite[Sec. 19.2, ecs. (19.13)--(19.19), pp. 627--628]{chaparro2026}
 
-\pregunta{7}{Radio de Bohr para un sistema ligado gravitacionalmente}
+\begin{samepage}
+
+\pregunta{10}{Nodos centrales para estados pares del pozo infinito}
+
+Considere las soluciones de la ecuación de Schrödinger para una partícula en un pozo de potencial unidimensional infinitamente profundo. En el centro del pozo, la densidad de probabilidad se anula para:
+
+\begin{enumerate}
+    \item \textcolor{red}{Los estados con $n$ par ($n=2,4,6,\ldots$).}
+    \item Los estados con $n$ impar ($n=1,3,5,\ldots$).
+    \item Únicamente el estado base ($n=1$).
+    \item Cualquier estado ($n=1,2,3,\ldots$).
+    \item Todos los estados excepto el estado base.
+\end{enumerate}
+
+\textbf{Desarrollo.} Para un pozo entre $x=0$ y $x=L$, las autofunciones son $\psi_n(x)=\sqrt{2/L}\sin(n\pi x/L)$. En el centro, $x=L/2$, se obtiene $\psi_n(L/2)\propto\sin(n\pi/2)$, que se anula cuando $n$ es par; por tanto, también se anula la densidad $|\psi_n|^2$. La opción correcta es \textbf{a)}. \parencite[Sec. 19.2, ecs. (19.13)--(19.19), pp. 627--628]{chaparro2026}
+\end{samepage}
+
+\pregunta{11}{Radio de Bohr para un sistema ligado gravitacionalmente}
 
 Suponga que un electrón y un neutrón forman un estado ligado por gravedad, en vez de por atracción electrostática. Sea $G$ la constante de gravitación de Newton y $m_e$ y $m_n$ las masas del electrón y del neutrón. Bajo la aproximación $m_e\ll m_n$, ¿cuál es el radio de Bohr de este sistema?
 
@@ -183,7 +265,7 @@ a_g\approx\frac{\hbar^2}{Gm_e^2m_n}.
 \]
 La opción correcta es \textbf{a)}. \parencite[Sec. 20.2, pp. 661--662; Sec. 20.4, ec. (20.68), p. 675]{chaparro2026}
 
-\pregunta{8}{Energía de enlace del ion $\mathrm{Li}^{++}$}
+\pregunta{12}{Energía de enlace del ion $\mathrm{Li}^{++}$}
 
 ¿Cuál es la energía de enlace del electrón en el nivel $n=1$ de un ion de litio doblemente ionizado, $\mathrm{Li}^{++}$?
 
@@ -201,7 +283,7 @@ E_{\mathrm{enlace}}=|E_1|=13.6\times\frac{3^2}{1^2}\ \mathrm{eV}=122.4\ \mathrm{
 \]
 La opción correcta es \textbf{a)}. \parencite[Sec. 20.4, ec. (20.69), pp. 675--676]{chaparro2026}
 
-\pregunta{9}{Escalamiento de la energía de enlace en un átomo hidrogenoide}
+\pregunta{13}{Escalamiento de la energía de enlace en un átomo hidrogenoide}
 
 Considere un átomo similar al hidrógeno en el que una partícula de masa $2m_e$ y carga de magnitud $2e$ orbita un protón. Suponiendo que la masa del protón es mucho mayor que la de la partícula orbitante, ¿cuál es la energía de enlace de este átomo en términos de la energía de enlace $E$ del hidrógeno ordinario?
 
@@ -221,7 +303,7 @@ Considere un átomo similar al hidrógeno en el que una partícula de masa $2m_e
 \]
 La opción correcta es \textbf{a)}. \parencite[Sec. 20.2, pp. 661--662; Sec. 20.4, ec. (20.69), pp. 675--676]{chaparro2026}
 
-\pregunta{10}{Probabilidad radial de una partícula en tres dimensiones}
+\pregunta{14}{Probabilidad radial de una partícula en tres dimensiones}
 
 Una partícula en tres dimensiones tiene la función de onda radial normalizada
 \[
@@ -241,15 +323,23 @@ R(r)=
     \item $1$.
 \end{enumerate}
 
-\textbf{Desarrollo.} La densidad de probabilidad radial es $P(r)=r^2|R(r)|^2$. Para $r>a$, la función dada produce $P(r)=a/r^2$. Por tanto, la fracción de probabilidad entre $a$ y $2a$ es
+\textbf{Desarrollo.} Como $R(r)$ es la parte radial de la función de onda, la densidad de probabilidad radial incluye el factor geométrico $r^2$: $P(r)=r^2|R(r)|^2$ (Sec. 20.5, ec. 20.78). Para $r>a$,
 \[
-\frac{\displaystyle\int_a^{2a}P(r)\,dr}{\displaystyle\int_a^{\infty}P(r)\,dr}
-=\frac{\displaystyle\int_a^{2a}a r^{-2}\,dr}{\displaystyle\int_a^{\infty}a r^{-2}\,dr}
-=\frac{1/2}{1}=\frac12.
+P(r)=r^2\left|\frac{\sqrt{a}}{r^2}\right|^2=\frac{a}{r^2}.
 \]
-La opción correcta es \textbf{a)}. \parencite[Sec. 20.5, ecs. (20.77)--(20.79), pp. 679--680]{chaparro2026}
+La normalización radial se verifica,
+\[
+\int_0^{\infty}P(r)\,dr=\int_a^{\infty}\frac{a}{r^2}\,dr=1.
+\]
+Así, la probabilidad entre $a$ y $2a$, de acuerdo con la ec. 20.79, es
+\[
+P(a\leq r\leq2a)=\int_a^{2a}\frac{a}{r^2}\,dr
+=a\left[-\frac{1}{r}\right]_a^{2a}
+=1-\frac12=\frac12.
+\]
+Por tanto, la opción \textbf{a)} es correcta. No hay error en el resultado: el factor $r^2$ ya está incorporado en la densidad radial, así que no se multiplica además por $4\pi r^2$. \parencite[Sec. 20.5, ecs. (20.77)--(20.79), pp. 679--680]{chaparro2026}
 
-\pregunta{11}{Radio más probable del estado $2p$ del hidrógeno}
+\pregunta{15}{Radio más probable del estado $2p$ del hidrógeno}
 
 La función de onda radial del estado $2p$ del hidrógeno es
 \[
@@ -272,7 +362,7 @@ donde $a_0$ es el radio de Bohr. ¿Cuál es el valor más probable del radio $r$
 \]
 La opción correcta es \textbf{a)}. \parencite[Sec. 20.4, ec. (20.67), pp. 675--676; Sec. 20.5, ecs. (20.77)--(20.78), pp. 679--680]{chaparro2026}
 
-\pregunta{12}{Transición hiperfina por inversión del espín}
+\pregunta{16}{Transición hiperfina por inversión del espín}
 
 En el estado fundamental del hidrógeno, los espines del electrón y del protón pasan de estar alineados a anti-alineados. ¿Cómo se denomina esta transición?
 
