@@ -1,0 +1,253 @@
+\documentclass[11pt]{article}
+\usepackage[spanish]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[paperwidth=84.1cm,paperheight=118.9cm,margin=3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage[numbers]{natbib}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{contour}
+\contourlength{0.35pt}
+\usepackage{tikz}
+\usepackage[most]{tcolorbox}
+\usetikzlibrary{arrows.meta,positioning,calc,babel}
+\usepackage[scaled=0.96]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\addto\captionsspanish{\renewcommand{\refname}{REFERENCIAS}}
+\renewcommand{\bibfont}{\fontsize{22}{28}\selectfont}
+\setlength{\bibsep}{4mm}
+
+\definecolor{UdeaGreen}{HTML}{0D6939}
+\definecolor{UdeaDeep}{HTML}{073B2B}
+\definecolor{UdeaTeal}{HTML}{247C78}
+\definecolor{UdeaBlue}{HTML}{526F82}
+\definecolor{UdeaPale}{HTML}{E5F0EB}
+\definecolor{UdeaMint}{HTML}{C5DDD2}
+\definecolor{PageSage}{HTML}{DCE9E3}
+\definecolor{PanelBase}{HTML}{EEF5F2}
+\definecolor{Ink}{HTML}{1C2926}
+\definecolor{SoftInk}{HTML}{455B58}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65\baselineskip}
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\posterbody}{\fontsize{31}{42}\selectfont}
+\newcommand{\postercaption}{\fontsize{22}{28}\selectfont}
+\newtcolorbox{posterpanel}[1]{
+  enhanced,
+  colback=PanelBase,
+  colframe=UdeaMint,
+  coltitle=white,
+  colbacktitle=UdeaGreen,
+  title={#1},
+  fonttitle=\sffamily\bfseries\fontsize{35}{42}\selectfont,
+  boxrule=1.5pt,
+  arc=4mm,
+  left=7mm,
+  right=7mm,
+  top=7mm,
+  bottom=7mm,
+  before skip=6mm,
+  after skip=6mm
+}
+
+\begin{document}
+\pagecolor{PageSage}
+\color{Ink}
+
+\begin{tcolorbox}[
+  enhanced,
+  colback=UdeaDeep,
+  colframe=UdeaDeep,
+  boxrule=0pt,
+  arc=5mm,
+  left=10mm,
+  right=10mm,
+  top=10mm,
+  bottom=10mm
+]
+\begin{minipage}[c]{0.68\textwidth}
+  {\color{white}\bfseries\fontsize{64}{74}\selectfont El timbre de un agujero negro:\\¿puede revelar nueva física?\par}
+  \vspace{5mm}
+  {\color{white}\fontsize{32}{39}\selectfont Perturbaciones axiales y modos cuasinormales en agujeros negros con pelo escalar\par}
+  \vspace{8mm}
+  {\color{white}\fontsize{29}{36}\selectfont Daniel Soto Villada\par}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.27\textwidth}
+  \centering
+  \includegraphics[width=0.96\linewidth]{LogoUdeaHorizontal-blanco.png}
+\end{minipage}
+\end{tcolorbox}
+
+\vspace{5mm}
+\begin{tcolorbox}[
+  enhanced,
+  colback=UdeaPale,
+  colframe=UdeaMint,
+  boxrule=1.2pt,
+  arc=4mm,
+  left=9mm,
+  right=9mm,
+  top=6mm,
+  bottom=6mm
+]
+{\fontsize{30}{39}\selectfont Cuando dos agujeros negros se unen, el objeto recién formado no se aquieta de inmediato: vibra y pierde energía en ondas. Ese breve “timbre” se llama \emph{ringdown}. Como en una campana, el patrón de vibración depende de las propiedades del objeto. La pregunta es si una propiedad adicional —la carga escalar— puede cambiar ese timbre.\par}
+\end{tcolorbox}
+
+\begin{posterpanel}{La respuesta de un agujero perturbado}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,scale=0.9,transform shape,>=Stealth,font=\sffamily]
+  \fill[UdeaPale,rounded corners=5mm] (0,0) rectangle (26,12);
+  \fill[UdeaPale,rounded corners=5mm] (27,0) rectangle (53,12);
+  \fill[UdeaPale,rounded corners=5mm] (54,0) rectangle (80,12);
+
+  \node[align=center,text=UdeaDeep,font=\bfseries\fontsize{23}{28}\selectfont] at (13,10.9) {\contour{white}{UN AGUJERO NEGRO SE PERTURBA}};
+  \foreach \xpos/\ypos/\size in {3/8.9/1.1,6/6.4/1.4,22/8.7/0.8,23/3.5/1.0,4/3.0/0.7} {
+    \fill[UdeaBlue!65] (\xpos,\ypos) circle (\size pt);
+  }
+  \draw[UdeaBlue!35,line width=1.2pt] (13,5.8) circle (4.9);
+  \draw[UdeaTeal!45,line width=1.6pt,dashed] (13,5.8) ellipse (4.15 and 2.55);
+  \fill[UdeaBlue!20] (13,5.8) ellipse (4.0 and 1.28);
+  \draw[UdeaBlue,line width=5pt,opacity=0.75] (13,5.8) ellipse (4.0 and 1.28);
+  \draw[UdeaTeal,line width=2.2pt] (13,5.8) ellipse (3.4 and 0.98);
+  \draw[UdeaMint,line width=1.8pt] (13,5.8) ellipse (2.8 and 0.69);
+  \fill[black!94] (13,5.8) circle (1.05);
+  \draw[white,line width=1.5pt,opacity=0.9] (13,5.8) circle (1.16);
+  \draw[UdeaTeal,line width=1.7pt,-{Stealth[length=4mm]}] (7.2,7.2) .. controls (8.5,8.8) and (9.8,8.5) .. (10.8,7.6);
+  \node[text=UdeaDeep,font=\fontsize{20}{24}\selectfont] at (5.0,8.2) {\contour{white}{perturbación}};
+  \node[text=UdeaDeep,font=\fontsize{20}{24}\selectfont] at (20.5,6.2) {\contour{white}{horizonte}};
+  \draw[UdeaTeal,line width=1.1pt,-{Stealth[length=3mm]}] (18.7,6.0)--(14.1,6.2);
+  \node[align=center,text=SoftInk,font=\fontsize{21}{26}\selectfont] at (13,0.75) {\contour{white}{La geometría responde a una pequeña}\\\contour{white}{deformación del campo gravitatorio}};
+
+  \draw[UdeaGreen,line width=2.8pt,-{Stealth[length=6mm]}] (23.5,5.8)--(29.1,5.8);
+
+  \node[align=center,text=UdeaDeep,font=\bfseries\fontsize{23}{28}\selectfont] at (40,10.9) {\contour{white}{EL POTENCIAL FILTRA LAS ONDAS}};
+  \draw[UdeaMint!80!black,line width=0.8pt] (30,2.8) grid[step=2] (51,8.8);
+  \draw[SoftInk,line width=1.5pt,->] (30,2.7)--(51.5,2.7) node[right,font=\fontsize{19}{23}\selectfont] {\contour{white}{$r_*$}};
+  \draw[SoftInk,line width=1.5pt,->] (30,2.7)--(30,9.0) node[above,font=\fontsize{19}{23}\selectfont] {\contour{white}{$V_\ell$}};
+  \draw[UdeaGreen!15,fill=UdeaGreen!15] plot[domain=0:8.4,samples=100] ({30.5+2.35*\x},{2.8+4.3*exp(-((\x-4.2)^2)/2.5)}) -- (50.24,2.8)--(30.5,2.8)--cycle;
+  \draw[UdeaGreen,line width=3.2pt] plot[domain=0:8.4,samples=140] ({30.5+2.35*\x},{2.8+4.3*exp(-((\x-4.2)^2)/2.5)});
+  \draw[UdeaTeal,line width=2.7pt,dashed] plot[domain=0:8.4,samples=140] ({30.5+2.35*\x},{2.8+3.55*exp(-((\x-4.0)^2)/2.9)});
+  \draw[UdeaBlue,line width=2.7pt,dotted] plot[domain=0:8.4,samples=140] ({30.5+2.35*\x},{2.8+2.85*exp(-((\x-4.45)^2)/3.4)});
+  \fill[UdeaGreen] (40.4,7.1) circle (2.5pt);
+  \node[text=UdeaDeep,font=\fontsize{19}{23}\selectfont] at (45.4,8.4) {\contour{white}{cima de la barrera}};
+  \draw[UdeaGreen,line width=1.1pt,-{Stealth[length=3mm]}] (43.4,8.1)--(40.7,7.2);
+  \node[align=center,text=SoftInk,font=\fontsize{21}{26}\selectfont] at (40,0.75) {\contour{white}{La forma de esta barrera influye}\\\contour{white}{en las frecuencias de la respuesta}};
+
+  \draw[UdeaGreen,line width=2.8pt,-{Stealth[length=6mm]}] (50.9,5.8)--(56.1,5.8);
+
+  \node[align=center,text=UdeaDeep,font=\bfseries\fontsize{23}{28}\selectfont] at (67,10.9) {\contour{white}{EL AGUJERO DEJA UN TIMBRE}};
+  \draw[UdeaMint!80!black,line width=0.8pt] (57,3.0) grid[step=2] (78,8.8);
+  \draw[SoftInk,line width=1.5pt,->] (57,5.4)--(78.2,5.4) node[right,font=\fontsize{19}{23}\selectfont] {\contour{white}{$t$}};
+  \draw[SoftInk,line width=1.5pt,->] (57,3.0)--(57,9.0);
+  \draw[UdeaGreen,line width=3pt] plot[domain=0:7.3,samples=300] ({57.5+2.75*\x},{5.4+1.55*exp(-0.30*\x)*sin(360*\x)});
+  \draw[UdeaBlue,line width=1.7pt,dashed] plot[domain=0:7.3,samples=140] ({57.5+2.75*\x},{5.4+1.55*exp(-0.30*\x)});
+  \draw[UdeaBlue,line width=1.7pt,dashed] plot[domain=0:7.3,samples=140] ({57.5+2.75*\x},{5.4-1.55*exp(-0.30*\x)});
+  \node[text=UdeaDeep,font=\fontsize{19}{23}\selectfont] at (62.4,8.2) {\contour{white}{oscilación}};
+  \draw[UdeaTeal,line width=1.1pt,-{Stealth[length=3mm]}] (63.9,7.8)--(64.2,6.2);
+  \node[text=UdeaDeep,font=\fontsize{19}{23}\selectfont] at (72.6,3.2) {\contour{white}{amortiguamiento}};
+  \draw[UdeaTeal,line width=1.1pt,-{Stealth[length=3mm]}] (71.8,3.7)--(72.3,4.5);
+  \node[align=center,text=SoftInk,font=\fontsize{21}{26}\selectfont] at (67,0.75) {\contour{white}{La vibración pierde amplitud}\\\contour{white}{hasta desaparecer}};
+\end{tikzpicture}
+
+\vspace{2mm}
+{\postercaption\color{SoftInk}La secuencia ayuda a visualizar el ringdown; no es una simulación de una fusión ni un registro observado.\par}
+\end{posterpanel}
+
+\vspace{5mm}
+\begin{tcolorbox}[
+  enhanced,
+  colback=UdeaPale,
+  colframe=UdeaMint,
+  boxrule=1.2pt,
+  arc=4mm,
+  left=9mm,
+  right=9mm,
+  top=6mm,
+  bottom=6mm
+]
+\begin{minipage}[c]{0.34\textwidth}
+  {\color{UdeaGreen}\bfseries\fontsize{29}{35}\selectfont ¿Cómo se calcula ese timbre?\par}
+  \vspace{3mm}
+  {\fontsize{27}{35}\selectfont La perturbación se reduce a una ecuación de onda en un potencial efectivo:\par}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.62\textwidth}
+  \begin{center}
+  {\fontsize{38}{46}\selectfont $\displaystyle \frac{d^2\Psi}{dr_*^2}+\left[\omega^2-V_{\ell}(r_*)\right]\Psi=0$\par}
+  \end{center}
+  {\fontsize{26}{34}\selectfont Esta ecuación tiene la forma de la ecuación de Schrödinger \cite{chaparro2026}; aquí, sin embargo, $\Psi$ describe una perturbación clásica de la gravedad, no una partícula cuántica.\par}
+\end{minipage}
+\end{tcolorbox}
+
+\begin{posterpanel}{El potencial efectivo: una barrera que cambia con la carga escalar}
+\centering
+{\fontsize{27}{35}\selectfont Las curvas comparan distintos parámetros del agujero negro. La aproximación WKB (Wentzel–Kramers–Brillouin) estima las frecuencias usando sobre todo la forma de la barrera cerca de su máximo.\par}
+\vspace{3mm}
+\includegraphics[page=17,trim={48pt 373pt 45pt 307pt},clip,width=0.88\linewidth]{2503.22348v2.pdf}
+
+{\postercaption\color{SoftInk}\parbox{0.9\linewidth}{Potencial efectivo para distintos valores de $\xi_2$ y dos masas. Son resultados teóricos, no mediciones astronómicas. Recorte de la figura 4.3 de \cite{charmousis2025axial}.}\par}
+\end{posterpanel}
+
+\begin{posterpanel}{Una propiedad adicional cambia la respuesta}
+\posterbody
+En estas soluciones estáticas, la masa no es el único parámetro que caracteriza al agujero negro. También puede aparecer una carga asociada a un campo escalar; a esta propiedad se le llama \emph{pelo escalar}, sin relación con cabello literal. Tal como describen Charmousis et al., esa carga modifica el potencial efectivo que gobierna las perturbaciones axiales. Al cambiar la forma de la barrera, cambian también las frecuencias calculadas respecto al caso de Schwarzschild, que no tiene esa carga. La aproximación WKB permite estimar esas frecuencias a partir del máximo del potencial, como se aprecia en la gráfica \cite{charmousis2025axial}.
+\end{posterpanel}
+
+\vspace{2mm}
+\begin{posterpanel}{Una misma barrera, distintos perfiles}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,scale=0.9,transform shape,>=Stealth,font=\sffamily]
+  \fill[UdeaPale!70,rounded corners=4mm] (0,0) rectangle (80,12);
+  \fill[UdeaMint!35] (5,1.1)--(47,1.1)--(52,2.7)--(10,2.7)--cycle;
+
+  \foreach \q/\qn/\c in {0/0.2/UdeaBlue,0.2/0.4/UdeaTeal,0.4/0.6/UdeaGreen,0.6/0.8/UdeaTeal,0.8/1/UdeaBlue} {
+    \path[fill=\c,opacity=0.25,draw=none]
+      plot[domain=-3.6:3.6,samples=55]
+      ({7+4.6*(\x+3.6)+5*\q},{1.25+1.45*\q+(5.6+0.45*cos(180*\q))*exp(-((\x-0.2*\q)^2)/1.9)}) --
+      plot[domain=-3.6:3.6,samples=55]
+      ({7+4.6*(-\x+3.6)+5*\qn},{1.25+1.45*\qn+(5.6+0.45*cos(180*\qn))*exp(-((-\x-0.2*\qn)^2)/1.9)}) -- cycle;
+  }
+  \foreach \q/\c in {0/UdeaBlue,0.2/UdeaTeal,0.4/UdeaGreen,0.6/UdeaTeal,0.8/UdeaBlue,1/UdeaDeep} {
+    \draw[\c,line width=2.4pt]
+      plot[domain=-3.6:3.6,samples=75]
+      ({7+4.6*(\x+3.6)+5*\q},{1.25+1.45*\q+(5.6+0.45*cos(180*\q))*exp(-((\x-0.2*\q)^2)/1.9)});
+  }
+  \foreach \rad in {-2.7,-1.8,-0.9,0,0.9,1.8,2.7} {
+    \draw[UdeaBlue!70,line width=1.1pt,opacity=0.8]
+      plot[domain=0:1,samples=25]
+      ({7+4.6*(\rad+3.6)+5*\x},{1.25+1.45*\x+(5.0+0.45*cos(180*\x))*exp(-((\rad-0.2*\x)^2)/1.9)});
+  }
+  \draw[SoftInk,line width=1.6pt,-{Stealth[length=3mm]}] (5.5,1.2)--(49,1.2) node[right,font=\fontsize{18}{22}\selectfont] {\contour{white}{$r_*$}};
+  \draw[SoftInk,line width=1.6pt,-{Stealth[length=3mm]}] (5.5,1.2)--(11,3.1) node[above,font=\fontsize{18}{22}\selectfont] {\contour{white}{$\xi_2$}};
+  \draw[SoftInk,line width=1.6pt,-{Stealth[length=3mm]}] (5.5,1.2)--(5.5,8.6) node[above,font=\fontsize{18}{22}\selectfont] {\contour{white}{$V_\ell$}};
+
+  \node[text=UdeaDeep,font=\fontsize{17}{21}\selectfont] at (29,9.6) {\contour{white}{La cima de la barrera}};
+  \draw[UdeaTeal,line width=1pt,-{Stealth[length=2.5mm]}] (29,8.9)--(28.5,7.7);
+  \node[align=left,text=UdeaDeep,font=\bfseries\fontsize{32}{39}\selectfont,text width=23cm] at (65,9.2) {\contour{white}{La barrera define el timbre}};
+  \node[align=left,text=SoftInk,font=\fontsize{31}{42}\selectfont,text width=23cm] at (65,4.7) {\contour{white}{Cada curva representa el potencial efectivo para}\\\contour{white}{una carga escalar $\xi_2$ distinta. Su altura y}\\\contour{white}{su forma influyen en la perturbación; la}\\\contour{white}{aproximación WKB usa la cima de la barrera}\\\contour{white}{para estimar las frecuencias del ringdown.}};
+\end{tikzpicture}
+\end{posterpanel}
+
+\vspace{3mm}
+\begin{posterpanel}{Qué revela una señal gravitacional}
+\posterbody
+En la ecuación, la frecuencia $\omega$ es compleja: una parte indica el ritmo de oscilación y la otra, qué tan rápido se apaga. Una representación sencilla del ringdown es $h(t)=A e^{-t/\tau}\cos(\omega_R t+\phi)$, donde $A$ es la amplitud, $\tau$ el tiempo de amortiguamiento, $\omega_R$ la frecuencia de oscilación y $\phi$ la fase. La barrera no se “oye” directamente: su efecto se refleja en el patrón y la duración de la señal. Para buscar diferencias entre modelos, habría que comparar esas características con las de ondas gravitacionales observadas.
+
+Tal como muestran los cálculos de Charmousis et al., en algunos de estos modelos las ondas gravitacionales axiales siguen una geometría efectiva distinta de la que guía la luz, de modo que sus horizontes pueden no coincidir. Son predicciones para agujeros negros estáticos sometidos a pequeñas perturbaciones: no representan una simulación de fusión ni una detección. Determinar si estas diferencias aparecen en el universo requiere contrastar los resultados teóricos con observaciones \cite{charmousis2025axial}.
+\end{posterpanel}
+
+\vspace{3mm}
+\enlargethispage{15mm}
+{\fontsize{23}{29}\selectfont
+\nocite{chaparro2026}
+\bibliographystyle{unsrtnat}
+\bibliography{bibliography}
+}
+
+\end{document}
